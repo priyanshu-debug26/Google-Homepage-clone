@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'arial', sans-serif;
+}
+
+section {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+section header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.left ul,
+.right ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left ul li {
+    list-style: none;
+    margin-left: 20px;
+    padding: 7px;
+}
+
+.left ul li a:hover {
+    text-decoration: underline;
+}
+
+.right ul li {
+    list-style: none;
+    margin-right: 20px;
+}
+
+.right ul li a:hover {
+    text-decoration: underline;
+}
+
+section header ul li a {
+    color: #111;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+section header ul li button {
+    background: rgb(59, 59, 246);
+    border: none;
+    outline: none;
+    padding: 10px 25px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+section .main {
+    width: 580px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+section .main .searchBox {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+section .main .searchBox .search {
+    width: 100%;
+    padding: 14px;
+    padding-left: 45px;
+    padding-right: 60px;
+    border-radius: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.23);
+    outline: none;
+    font-size: 16px;
+}
+
+section .main .searchBox .icons {
+    position: absolute;
+    top: 0%;
+    width: 100%;
+    display: flex;
+    padding: 11px 20px;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+}
+
+section .main .searchBox .icons .miclens {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+section .main .buttons {
+    margin-top: 20px;
+}
+
+section .main .buttons button {
+    margin: auto;
+    padding: 9px 27px;
+    color: rgba(0, 0, 0, 0.808);
+    background-color: rgb(255, 255, 255);
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    outline: none;
+}
+
+section .main .buttons button:hover {
+    border: 1px solid #dedede;
+}
+
+section .main .languages {
+    display: flex;
+    margin-top: 30px;
+}
+
+section .main .languages li {
+    list-style: none;
+    margin: 0px 3px;
+    font-size: 13px;
+}
+
+section .main .languages li a {
+    color: #2500c9;
+    text-decoration: none;
+}
+
+section .main .languages li a:hover {
+    text-decoration: underline;
+}
+
+section .footer {
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    width: 100%;
+    background: rgb(255, 255, 255);
+}
+
+section .footer .row {
+    padding: 15px 25px;
+    border-top: 1px solid rgba(0, 0, 0, 0.134);
+    color: #000000;
+}
+
+section .footer .row.row2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+section .footer .row.row2 ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-size: 14px;
+}
+
+section .footer .row.row2 ul li a {
+    text-decoration: none;
+    color: #000000;
+}
+
+section .footer .row.row2 ul li a:hover {
+    text-decoration: underline;
+}
